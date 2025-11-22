@@ -1,0 +1,218 @@
+.container {
+  min-height: 100vh;
+  padding: 2rem;
+}
+
+.main {
+  max-width: 1200px;
+  margin: 0 auto;
+  background: white;
+  border-radius: 16px;
+  padding: 3rem;
+  box-shadow: 0 20px 60px rgba(0, 0, 0, 0.3);
+}
+
+.title {
+  font-size: 2.5rem;
+  font-weight: 700;
+  text-align: center;
+  margin-bottom: 1rem;
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+}
+
+.description {
+  text-align: center;
+  color: #666;
+  font-size: 1.1rem;
+  margin-bottom: 3rem;
+}
+
+.stats {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: 1.5rem;
+  margin-bottom: 3rem;
+}
+
+.statCard {
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  padding: 2rem;
+  border-radius: 12px;
+  text-align: center;
+  color: white;
+  box-shadow: 0 4px 15px rgba(102, 126, 234, 0.4);
+}
+
+.statValue {
+  font-size: 3rem;
+  font-weight: 700;
+  margin-bottom: 0.5rem;
+}
+
+.statLabel {
+  font-size: 0.9rem;
+  opacity: 0.9;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+}
+
+.webhookInfo {
+  background: #f8f9fa;
+  padding: 2rem;
+  border-radius: 12px;
+  margin-bottom: 3rem;
+}
+
+.webhookInfo h2 {
+  margin-bottom: 1rem;
+  color: #333;
+}
+
+.endpoint {
+  background: #fff;
+  padding: 1rem;
+  border-radius: 8px;
+  border: 2px solid #667eea;
+  margin-bottom: 1rem;
+  overflow-x: auto;
+}
+
+.endpoint code {
+  color: #667eea;
+  font-size: 0.95rem;
+  font-family: 'Courier New', monospace;
+}
+
+.instructions {
+  color: #666;
+  margin-bottom: 1rem;
+}
+
+.testButton {
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  color: white;
+  border: none;
+  padding: 0.75rem 2rem;
+  border-radius: 8px;
+  font-size: 1rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: transform 0.2s;
+}
+
+.testButton:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 4px 15px rgba(102, 126, 234, 0.4);
+}
+
+.logsSection {
+  margin-bottom: 3rem;
+}
+
+.logsSection h2 {
+  margin-bottom: 1.5rem;
+  color: #333;
+}
+
+.logs {
+  max-height: 500px;
+  overflow-y: auto;
+}
+
+.emptyState {
+  text-align: center;
+  padding: 3rem;
+  color: #999;
+  font-style: italic;
+}
+
+.logEntry {
+  background: #f8f9fa;
+  padding: 1.5rem;
+  border-radius: 8px;
+  margin-bottom: 1rem;
+  border-left: 4px solid #ccc;
+  position: relative;
+}
+
+.logEntry.success {
+  border-left-color: #28a745;
+  background: #f0f9f4;
+}
+
+.logEntry.error {
+  border-left-color: #dc3545;
+  background: #fdf0f0;
+}
+
+.logHeader {
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 0.5rem;
+  font-weight: 600;
+}
+
+.orderId {
+  color: #667eea;
+}
+
+.timestamp {
+  color: #999;
+  font-size: 0.9rem;
+  font-weight: 400;
+}
+
+.logMessage {
+  color: #666;
+  margin-bottom: 0.5rem;
+}
+
+.logStatus {
+  font-size: 0.85rem;
+  font-weight: 600;
+}
+
+.success .logStatus {
+  color: #28a745;
+}
+
+.error .logStatus {
+  color: #dc3545;
+}
+
+.setupGuide {
+  background: #fff9e6;
+  padding: 2rem;
+  border-radius: 12px;
+  border: 2px solid #ffc107;
+}
+
+.setupGuide h2 {
+  margin-bottom: 1rem;
+  color: #333;
+}
+
+.setupGuide ol {
+  margin-left: 1.5rem;
+}
+
+.setupGuide li {
+  margin-bottom: 1rem;
+  line-height: 1.6;
+}
+
+.setupGuide ul {
+  margin-top: 0.5rem;
+  margin-left: 1.5rem;
+}
+
+.setupGuide code {
+  background: #fff;
+  padding: 0.2rem 0.5rem;
+  border-radius: 4px;
+  font-family: 'Courier New', monospace;
+  color: #667eea;
+}
